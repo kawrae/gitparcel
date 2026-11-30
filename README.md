@@ -57,7 +57,7 @@ support requires the streaming endpoint in `scripts/serve.js`.
 ## Translations
 
 English is the default. Use the globe button next to **Guide** to switch to French, Spanish,
-German, Polish, Ukrainian, Brazilian Portuguese, Japanese, Simplified Chinese or Palestinian Arabic. GitParcel
+German, Polish, Ukrainian, Brazilian Portuguese, Turkish, Japanese, Simplified Chinese or Palestinian Arabic. GitParcel
 loads the chosen translation from `public/locales/` and remembers the choice in the browser.
 
 To add a language, copy an existing JSON catalog, translate its values, and add the language to
